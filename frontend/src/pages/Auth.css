@@ -1,0 +1,118 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e9eee6;
+    padding: 30px 15px;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 440px;
+    background: #fff;
+    padding: 45px;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.07);
+}
+
+.auth-logo {
+    display: block;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 700;
+    color: #283d32;
+    text-decoration: none;
+    margin-bottom: 35px;
+}
+
+.auth-label {
+    color: #647b67;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.auth-card h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin: 12px 0;
+    color: #24251f;
+}
+
+.auth-subtitle {
+    color: #77786f;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.auth-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-card label {
+    font-size: 13px;
+    font-weight: 600;
+    margin: 14px 0 8px;
+    color: #333;
+}
+
+.auth-card input {
+    padding: 13px;
+    border: 1px solid #deded6;
+    border-radius: 5px;
+    outline: none;
+    font-size: 14px;
+}
+
+.auth-card input:focus {
+    border-color: #647b67;
+}
+
+.auth-card button {
+    margin-top: 25px;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    background: #283d32;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.auth-card button:hover {
+    background: #3c5948;
+}
+
+.auth-switch {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #777;
+}
+
+.auth-switch a {
+    color: #536c57;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.auth-error {
+    color: #c0392b;
+    background: #fcebea;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 30px 22px;
+    }
+}
